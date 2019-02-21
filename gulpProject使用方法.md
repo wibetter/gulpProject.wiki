@@ -83,10 +83,12 @@ gulpProject.online();
 
 
 - **创建系统模板**
-## gulpProject自带一套前端项目代码模板，以便用户参考使用
 
 ```bash
+# gulpProject自带一套前端项目代码模板，以便用户参考使用
+
 gulpProject create -template=default #目前只有default模板
+
 或者 gulpProject create
 ```
 
